@@ -1,67 +1,158 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#087f73">
-<title>All Digital Sheba | ডিজিটাল সেবা কেন্দ্র</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10152f">
+<title>TV Solve Live | All Digital Sheba</title>
 <style>
-:root{--teal:#087f73;--teal2:#0b9c8c;--ink:#34394b;--muted:#74798a;--bg:#f7f8fc;--line:#ead5df;--pink:#fff9fc;--red:#d83e55}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Bengali",sans-serif}
-header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 3px 15px #26304a12}
-.nav{max-width:1050px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-size:20px;font-weight:900;color:var(--teal);display:flex;align-items:center;gap:10px}.brandmark{width:42px;height:42px;border-radius:15px;background:linear-gradient(145deg,#c5f4ec,#e8dfff);display:grid;place-items:center;font-size:22px}
-.navright{display:flex;align-items:center;gap:10px}.balance{background:#eef7f6;color:var(--teal);border:1px solid #c9e4df;border-radius:22px;padding:8px 13px;font-weight:800}.circle{width:42px;height:42px;border:0;border-radius:50%;background:#087f73;color:#fff;font-weight:900;font-size:17px}
-main{max-width:1050px;margin:20px auto;padding:0 16px}.welcome{background:linear-gradient(120deg,#d8f1ee,#edf3ff);border:1px solid #c7e5e0;border-radius:20px;padding:20px;margin-bottom:18px}
-.welcome h1{font-size:clamp(24px,4vw,34px);margin:0 0 5px;color:#126f68}.welcome p{margin:0;color:#566476}
-.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 2px 14px}.toolbar h2{font-size:23px;margin:0;color:#126f68}.search{width:min(100%,280px);border:1px solid #d8dce7;background:white;border-radius:12px;padding:10px 12px;font:inherit}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-.card{background:var(--pink);border:1px solid var(--line);border-radius:24px;padding:18px 14px;text-align:center;box-shadow:0 3px 7px #49334a0a;display:flex;flex-direction:column;align-items:center;min-height:235px}
-.service-icon{width:76px;height:76px;border-radius:50%;background:#f2f3f5;display:grid;place-items:center;font-size:35px;margin-bottom:10px}
-.card h3{font-size:17px;line-height:1.45;min-height:50px;margin:0 0 12px;color:#505466}
-.status{display:inline-block;background:#ffe8ed;color:#c43b52;border-radius:20px;padding:6px 12px;font-size:13px;font-weight:800}
-.price{font-size:22px;font-weight:900;margin-top:10px;color:#565b6b}
-.card button{margin-top:13px;border:0;border-radius:11px;padding:9px 15px;background:#087f73;color:#fff;font-weight:800;font:inherit;cursor:pointer}
-.note{margin:24px 0;background:#fff7dc;border:1px solid #f0dfa0;border-radius:14px;padding:14px 16px;font-size:14px;color:#655323}
-.support{position:fixed;left:18px;bottom:18px;border:0;border-radius:50px;padding:13px 17px;background:#0a9a73;color:#fff;font-weight:900;box-shadow:0 5px 20px #0002;cursor:pointer}
-.theme{position:fixed;right:17px;bottom:18px;border:1px solid #ddd;border-radius:50%;width:48px;height:48px;background:#fff;font-size:22px;cursor:pointer}
-footer{text-align:center;color:#778094;padding:25px 12px;font-size:13px}
-.modal{display:none;position:fixed;inset:0;background:#111827a8;z-index:10;padding:18px;overflow:auto}.modal.open{display:block}.dialog{max-width:520px;margin:30px auto;background:white;border-radius:18px;padding:20px}.dialog h2{margin:0 0 8px;color:var(--teal)}.dialog p{color:var(--muted);font-size:14px}.dialog label{display:block;font-weight:750;margin:13px 0 5px}.dialog input,.dialog textarea,.dialog select{width:100%;padding:11px;border:1px solid #d6dbe5;border-radius:10px;font:inherit}.dialog .actions{display:flex;gap:9px;margin-top:16px}.dialog button{border:0;border-radius:10px;padding:11px 15px;font-weight:800;cursor:pointer}.primary{background:var(--teal);color:white}.secondary{background:#edf0f5;color:#30384b}
-.dark{--bg:#151a25;--ink:#e9edf6;--muted:#adb5c6;--pink:#202637;--line:#424052}.dark header,.dark .card,.dark .dialog{background:#202637;color:#e9edf6}.dark .card h3{color:#e2e6ef}.dark .balance,.dark .search{background:#283247;color:#e9edf6}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}}
-@media(max-width:420px){.grid{gap:10px}.card{padding:14px 9px;min-height:220px}.card h3{font-size:15px}.brand{font-size:17px}}
+:root{--bg:#0b1025;--panel:#171d3d;--muted:#aeb8d7;--line:#303b69;--pink:#ff4da6;--cyan:#39d5ff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 10% 0,#27245c 0,transparent 34%),radial-gradient(circle at 95% 15%,#143d59 0,transparent 30%),var(--bg);color:#f7f8ff;font-family:system-ui,"Noto Sans Bengali",sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:18px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 0 22px}
+.brand{font-size:clamp(24px,5vw,36px);font-weight:900}
+.brand b{background:linear-gradient(90deg,var(--cyan),#b88cff,var(--pink));background-clip:text;color:transparent}
+.tag{border:1px solid #435083;background:#1b2347;padding:8px 13px;border-radius:30px;color:#dce4ff;font-size:12px}
+.hero{position:relative;overflow:hidden;padding:25px;border-radius:24px;background:linear-gradient(115deg,#3b2378,#124d72 58%,#8c2c69);box-shadow:0 18px 45px #0005}
+.hero:after{content:"▶";position:absolute;right:30px;top:5px;font-size:110px;color:#ffffff18}
+.hero h1{font-size:clamp(24px,5vw,40px);margin:0 0 8px}
+.hero p{margin:0;color:#e4eaff;max-width:600px;line-height:1.6}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 14px}
+input,select{background:#151c3a;color:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 14px;font:inherit}
+input{flex:1;min-width:190px}
+select{min-width:145px}
+.filters{display:flex;gap:8px;overflow:auto;padding:3px 0 16px}
+.chip{white-space:nowrap;background:#1a2244;color:#dce4ff;border:1px solid #384674;border-radius:30px;padding:9px 15px;font:inherit;cursor:pointer}
+.chip.active{background:linear-gradient(90deg,#6550dc,#b33b9d);border-color:transparent;color:white}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 13px}
+.sectionhead h2{font-size:20px;margin:0}
+.count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:13px}
+.card{display:block;text-align:left;text-decoration:none;color:white;border:1px solid #35416e;border-radius:18px;padding:10px;background:linear-gradient(155deg,#1c2650,#141a36);box-shadow:0 8px 22px #0002;transition:.18s;min-width:0}
+.card:hover{transform:translateY(-3px);border-color:#7e8cff}
+.thumb{height:100px;border-radius:13px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;font-weight:900;font-size:27px;letter-spacing:-1px;text-shadow:0 2px 8px #0006}
+.thumb:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #ffffff35;border-radius:50%;right:-55px;bottom:-100px;box-shadow:0 0 0 13px #ffffff0b,0 0 0 27px #ffffff08}
+.t1{background:linear-gradient(135deg,#ed315f,#ff9a45)}
+.t2{background:linear-gradient(135deg,#095caa,#36d1dc)}
+.t3{background:linear-gradient(135deg,#5533a7,#e34d9a)}
+.t4{background:linear-gradient(135deg,#087e73,#8ad45c)}
+.t5{background:linear-gradient(135deg,#202c72,#49a5e8)}
+.t6{background:linear-gradient(135deg,#a82d42,#ef8d39)}
+.t7{background:linear-gradient(135deg,#e8a52d,#e84f87)}
+.card strong{display:block;font-size:14px;margin:10px 2px 3px}
+.meta{display:flex;justify-content:space-between;gap:5px;color:var(--muted);font-size:11px;margin:0 2px 3px}
+.live{color:#79f4bd}
+.disabled{opacity:.78;cursor:default}
+.notice{margin-top:18px;border:1px solid #67572d;background:#352d1b;color:#ffe7a6;border-radius:15px;padding:13px;font-size:13px;line-height:1.6}
+footer{text-align:center;color:#8f9abb;font-size:12px;padding:25px 0 10px}
+@media(max-width:520px){.wrap{padding:13px}.hero{padding:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.thumb{height:86px}}
 </style>
 </head>
 <body>
-<header><nav class="nav"><div class="brand"><span class="brandmark">✦</span><span id="siteTitle">All Digital Sheba</span></div><div class="navright"><span class="balance">৳ 0.00</span><button class="circle" aria-label="প্রোফাইল">M</button></div></nav></header>
-<main>
-<section class="welcome"><h1>স্বাগতম, Maruf</h1><p>আপনার প্রয়োজনীয় ডিজিটাল সহায়তা এক জায়গায়। সেবার নিয়ম ও মূল্য আগে জেনে নিন।</p></section>
-<div class="toolbar"><h2>সকল ডিজিটাল সেবা</h2><input class="search" id="search" placeholder="সেবা খুঁজুন…" oninput="filterCards()"></div>
-<section class="grid" id="services">
-<article class="card" data-name="অনলাইন আবেদন সহায়তা"><div class="service-icon">📝</div><h3>অনলাইন আবেদন পূরণে সহায়তা</h3><span class="status">ℹ️ নিয়ম জেনে নিন</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('অনলাইন আবেদন পূরণে সহায়তা')">বিস্তারিত</button></article>
-<article class="card" data-name="সার্ভার কপি ডকুমেন্ট"><div class="service-icon">📄</div><h3>নিজের বৈধ ডকুমেন্ট ডাউনলোডে সহায়তা</h3><span class="status">ℹ️ অফিসিয়াল পোর্টাল</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('নিজের বৈধ ডকুমেন্ট ডাউনলোডে সহায়তা')">বিস্তারিত</button></article>
-<article class="card" data-name="সাইন কপি PDF"><div class="service-icon">✍️</div><h3>সাইন কপি ও PDF ফরম্যাটিং</h3><span class="status">ℹ️ বৈধ নথির জন্য</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('সাইন কপি ও PDF ফরম্যাটিং')">বিস্তারিত</button></article>
-<article class="card" data-name="PDF স্ক্যান"><div class="service-icon">📑</div><h3>স্ক্যান, প্রিন্ট ও PDF তৈরি</h3><span class="status">ℹ️ সেবা চালু</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('স্ক্যান, প্রিন্ট ও PDF তৈরি')">বিস্তারিত</button></article>
-<article class="card" data-name="জন্ম নিবন্ধন আবেদন সহায়তা"><div class="service-icon">📋</div><h3>জন্ম নিবন্ধন আবেদন বুঝতে সহায়তা</h3><span class="status">ℹ️ অফিসিয়াল নিয়ম</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('জন্ম নিবন্ধন আবেদন বুঝতে সহায়তা')">বিস্তারিত</button></article>
-<article class="card" data-name="NID correction guidance"><div class="service-icon">🪪</div><h3>NID সংশোধনের নিয়ম বুঝতে সহায়তা</h3><span class="status">ℹ️ নিজে আবেদন করুন</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('NID সংশোধনের নিয়ম বুঝতে সহায়তা')">বিস্তারিত</button></article>
-<article class="card" data-name="TIN certificate"><div class="service-icon">📃</div><h3>e-TIN পোর্টাল ব্যবহারে সহায়তা</h3><span class="status">ℹ️ অফিসিয়াল পোর্টাল</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('e-TIN পোর্টাল ব্যবহারে সহায়তা')">বিস্তারিত</button></article>
-<article class="card" data-name="ফর্ম ও ডকুমেন্ট প্রিন্ট"><div class="service-icon">🖨️</div><h3>ফর্ম, ছবি ও ডকুমেন্ট প্রিন্ট</h3><span class="status">ℹ️ সেবা চালু</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('ফর্ম, ছবি ও ডকুমেন্ট প্রিন্ট')">বিস্তারিত</button></article>
+<div class="wrap">
+
+<header class="top">
+<div class="brand">📺 TV <b>SOLVE LIVE</b></div>
+<div class="tag">ALL DIGITAL SHEBA · LIVE TV</div>
+</header>
+
+<section class="hero">
+<h1>তোমার পছন্দের টিভি, এক জায়গায়</h1>
+<p>চ্যানেলের কার্ডে চাপ দাও। যেসব চ্যানেলের লাইভ লিংক যোগ করা আছে, সেগুলো সরাসরি খুলবে।</p>
 </section>
-<div class="note"><b>গোপনীয়তা ও নিরাপত্তা:</b> এই ওয়েবসাইটে NID নম্বর, জন্মতারিখ, পাসওয়ার্ড, OTP, বায়োমেট্রিক বা পরিচয়পত্রের ছবি দেবেন না। সরকারি নথি কেবল সংশ্লিষ্ট সরকারি পোর্টাল ও অনুমোদিত প্রক্রিয়ায় সংগ্রহ করুন। আমরা সরকারি প্রতিষ্ঠান নই।</div>
-</main>
-<footer>© <span id="year"></span> All Digital Sheba — ডিজিটাল সহায়তা কেন্দ্র<br>সেবা ও মূল্য সম্পর্কে আগে যোগাযোগ করে নিশ্চিত হয়ে নিন।</footer>
-<button class="support" onclick="openContact()">☏ Live Support</button><button class="theme" onclick="document.body.classList.toggle('dark')" aria-label="থিম বদলান">☾</button>
-<div class="modal" id="modal"><div class="dialog"><h2 id="modalTitle">সেবা সম্পর্কে জানতে</h2><p>এই নমুনা পেজে অনলাইনে অর্ডার বা পেমেন্ট নেওয়া হয় না। যোগাযোগের তথ্য যোগ করতে ওয়েবসাইটের মালিকের সঙ্গে কথা বলুন।</p><label>আপনার পছন্দের সেবা</label><input id="serviceName" readonly><label>প্রশ্ন বা বার্তা (ঐচ্ছিক)</label><textarea id="message" rows="3" placeholder="সেবাটি সম্পর্কে কী জানতে চান?"></textarea><div class="actions"><button class="primary" onclick="alert('এটি ডেমো ফর্ম। লাইভ যোগাযোগের জন্য সাইটে যাচাইকৃত ব্যবসায়িক যোগাযোগের তথ্য যোগ করুন।')">বার্তা প্রস্তুত</button><button class="secondary" onclick="closeModal()">বন্ধ করুন</button></div></div></div>
+
+<div class="tools">
+<input id="search" placeholder="চ্যানেলের নাম খুঁজুন..." aria-label="চ্যানেল খুঁজুন">
+<select id="country">
+<option value="সব">সব দেশ</option>
+<option>বাংলাদেশ</option>
+<option>ভারত</option>
+<option>অন্যান্য</option>
+</select>
+</div>
+
+<nav class="filters">
+<button class="chip active" data-cat="সব">সব</button>
+<button class="chip" data-cat="নিউজ">নিউজ</button>
+<button class="chip" data-cat="বিনোদন">বিনোদন</button>
+<button class="chip" data-cat="খেলাধুলা">খেলাধুলা</button>
+<button class="chip" data-cat="অন্যান্য">অন্যান্য</button>
+</nav>
+
+<div class="sectionhead">
+<h2>🌟 চ্যানেল তালিকা</h2>
+<span class="count" id="count"></span>
+</div>
+
+<main class="grid" id="grid"></main>
+
+<div class="notice">
+ℹ️ Zee Bangla কার্ডে চাপ দিলে তোমার দেওয়া AnivoFlix পেজ খুলবে।
+অন্য চ্যানেলগুলোর লাইভ লিংক এখনো যোগ করা হয়নি।
+অনুমোদিত লিংক ব্যবহার করো।
+</div>
+
+<footer>© TV Solve Live · All Digital Sheba</footer>
+</div>
+
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-function filterCards(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.name.toLowerCase().includes(q)?'flex':'none')}
-function requestService(name){document.getElementById('serviceName').value=name;document.getElementById('modalTitle').textContent='সেবা: '+name;document.getElementById('modal').classList.add('open')}
-function openContact(){requestService('সাধারণ যোগাযোগ')}
-function closeModal(){document.getElementById('modal').classList.remove('open')}
+const zee="https://anivoflix.online/live-tv?play=https%3A%2F%2Fraw.githubusercontent.com%2Famazeyourself%2Fadaptive-streams%2Frefs%2Fheads%2Fmain%2Fstreams%2Fin%2FYuppTV%2FZeeBanglaHD.m3u8";
+
+const channels=[
+{name:"Somoy TV",country:"বাংলাদেশ",cat:"নিউজ",mark:"SOMOY",style:"t1"},
+{name:"Jamuna TV",country:"বাংলাদেশ",cat:"নিউজ",mark:"JAMUNA",style:"t2"},
+{name:"Channel 24",country:"বাংলাদেশ",cat:"নিউজ",mark:"24",style:"t3"},
+{name:"Ekattor TV",country:"বাংলাদেশ",cat:"নিউজ",mark:"৭১",style:"t4"},
+{name:"ATN News",country:"বাংলাদেশ",cat:"নিউজ",mark:"ATN",style:"t5"},
+{name:"NTV",country:"বাংলাদেশ",cat:"বিনোদন",mark:"NTV",style:"t6"},
+{name:"Zee Bangla",country:"ভারত",cat:"বিনোদন",mark:"ZEE বাংলা",style:"t7",url:zee},
+{name:"আরও চ্যানেল",country:"অন্যান্য",cat:"অন্যান্য",mark:"LIVE+",style:"t2"}
+];
+
+let cat="সব";
+const grid=document.getElementById("grid");
+
+function render(){
+const q=document.getElementById("search").value.trim().toLowerCase();
+const country=document.getElementById("country").value;
+
+const list=channels.filter(c=>
+(cat==="সব"||c.cat===cat)&&
+(country==="সব"||c.country===country)&&
+c.name.toLowerCase().includes(q)
+);
+
+document.getElementById("count").textContent=list.length+" টি চ্যানেল";
+
+grid.innerHTML=list.map(c=>{
+const ready=!!c.url;
+const inner=`
+<div class="thumb ${c.style}">${c.mark}</div>
+<strong>${c.name}</strong>
+<div class="meta">
+<span>${c.country} · ${c.cat}</span>
+<span class="${ready?'live':''}">${ready?'● LIVE':'DEMO'}</span>
+</div>`;
+
+return ready
+?`<a class="card" href="${c.url}" target="_blank" rel="noopener noreferrer">${inner}</a>`
+:`<div class="card disabled" title="লাইভ লিংক এখনো যোগ করা হয়নি">${inner}</div>`;
+}).join("");
+}
+
+document.querySelectorAll(".chip").forEach(b=>{
+b.addEventListener("click",()=>{
+document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");
+cat=b.dataset.cat;
+render();
+});
+});
+
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("country").addEventListener("change",render);
+render();
 </script>
 </body>
-</html><a href="https://wa.me/maruf81?s=t"
-   target="_blank"
-   rel="noopener">
-  WhatsApp এ যোগাযোগ করুন
-</a>
+</html>
