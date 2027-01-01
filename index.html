@@ -1,58 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bn">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>নিজের NID PDF সংগ্রহ করুন</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#087f73">
+<title>All Digital Sheba | ডিজিটাল সেবা কেন্দ্র</title>
 <style>
-:root{--navy:#10224a;--blue:#2563eb;--cyan:#06b6d4;--green:#10b981;--ink:#172554}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f3f7ff;color:#172033;line-height:1.65}
-.hero{padding:34px 18px 52px;color:white;text-align:center;background:linear-gradient(130deg,#172554,#2563eb 58%,#06b6d4);border-radius:0 0 30px 30px}
-.logo{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:20px;background:#ffffff24;font-size:32px;margin-bottom:10px}
-h1{font-size:clamp(25px,6vw,36px);line-height:1.3;margin:5px 0 10px}
-.hero p{margin:0 auto;max-width:620px;color:#eaf5ff}
-.wrap{max-width:760px;margin:-25px auto 35px;padding:0 15px}
-.card{background:white;border-radius:20px;padding:22px;margin:14px 0;box-shadow:0 12px 35px #18366c12;border:1px solid #e7edfa}
-.card h2{margin:0 0 12px;color:var(--ink);font-size:21px}
-.steps{padding-left:22px;margin:8px 0}
-.steps li{padding:5px 0}
-.btn{display:block;text-align:center;text-decoration:none;color:white;font-weight:700;background:linear-gradient(100deg,#2563eb,#06b6d4);padding:13px 18px;border-radius:13px;margin-top:16px}
-.note{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:14px;padding:14px;color:#065f46}
-.warn{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:14px;color:#9a3412}
-footer{text-align:center;color:#64748b;font-size:13px;padding:8px 15px 30px}
+:root{--teal:#087f73;--teal2:#0b9c8c;--ink:#34394b;--muted:#74798a;--bg:#f7f8fc;--line:#ead5df;--pink:#fff9fc;--red:#d83e55}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Bengali",sans-serif}
+header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 3px 15px #26304a12}
+.nav{max-width:1050px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:20px;font-weight:900;color:var(--teal);display:flex;align-items:center;gap:10px}.brandmark{width:42px;height:42px;border-radius:15px;background:linear-gradient(145deg,#c5f4ec,#e8dfff);display:grid;place-items:center;font-size:22px}
+.navright{display:flex;align-items:center;gap:10px}.balance{background:#eef7f6;color:var(--teal);border:1px solid #c9e4df;border-radius:22px;padding:8px 13px;font-weight:800}.circle{width:42px;height:42px;border:0;border-radius:50%;background:#087f73;color:#fff;font-weight:900;font-size:17px}
+main{max-width:1050px;margin:20px auto;padding:0 16px}.welcome{background:linear-gradient(120deg,#d8f1ee,#edf3ff);border:1px solid #c7e5e0;border-radius:20px;padding:20px;margin-bottom:18px}
+.welcome h1{font-size:clamp(24px,4vw,34px);margin:0 0 5px;color:#126f68}.welcome p{margin:0;color:#566476}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 2px 14px}.toolbar h2{font-size:23px;margin:0;color:#126f68}.search{width:min(100%,280px);border:1px solid #d8dce7;background:white;border-radius:12px;padding:10px 12px;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.card{background:var(--pink);border:1px solid var(--line);border-radius:24px;padding:18px 14px;text-align:center;box-shadow:0 3px 7px #49334a0a;display:flex;flex-direction:column;align-items:center;min-height:235px}
+.service-icon{width:76px;height:76px;border-radius:50%;background:#f2f3f5;display:grid;place-items:center;font-size:35px;margin-bottom:10px}
+.card h3{font-size:17px;line-height:1.45;min-height:50px;margin:0 0 12px;color:#505466}
+.status{display:inline-block;background:#ffe8ed;color:#c43b52;border-radius:20px;padding:6px 12px;font-size:13px;font-weight:800}
+.price{font-size:22px;font-weight:900;margin-top:10px;color:#565b6b}
+.card button{margin-top:13px;border:0;border-radius:11px;padding:9px 15px;background:#087f73;color:#fff;font-weight:800;font:inherit;cursor:pointer}
+.note{margin:24px 0;background:#fff7dc;border:1px solid #f0dfa0;border-radius:14px;padding:14px 16px;font-size:14px;color:#655323}
+.support{position:fixed;left:18px;bottom:18px;border:0;border-radius:50px;padding:13px 17px;background:#0a9a73;color:#fff;font-weight:900;box-shadow:0 5px 20px #0002;cursor:pointer}
+.theme{position:fixed;right:17px;bottom:18px;border:1px solid #ddd;border-radius:50%;width:48px;height:48px;background:#fff;font-size:22px;cursor:pointer}
+footer{text-align:center;color:#778094;padding:25px 12px;font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:#111827a8;z-index:10;padding:18px;overflow:auto}.modal.open{display:block}.dialog{max-width:520px;margin:30px auto;background:white;border-radius:18px;padding:20px}.dialog h2{margin:0 0 8px;color:var(--teal)}.dialog p{color:var(--muted);font-size:14px}.dialog label{display:block;font-weight:750;margin:13px 0 5px}.dialog input,.dialog textarea,.dialog select{width:100%;padding:11px;border:1px solid #d6dbe5;border-radius:10px;font:inherit}.dialog .actions{display:flex;gap:9px;margin-top:16px}.dialog button{border:0;border-radius:10px;padding:11px 15px;font-weight:800;cursor:pointer}.primary{background:var(--teal);color:white}.secondary{background:#edf0f5;color:#30384b}
+.dark{--bg:#151a25;--ink:#e9edf6;--muted:#adb5c6;--pink:#202637;--line:#424052}.dark header,.dark .card,.dark .dialog{background:#202637;color:#e9edf6}.dark .card h3{color:#e2e6ef}.dark .balance,.dark .search{background:#283247;color:#e9edf6}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}}
+@media(max-width:420px){.grid{gap:10px}.card{padding:14px 9px;min-height:220px}.card h3{font-size:15px}.brand{font-size:17px}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="logo">🪪</div>
-  <h1>নিজের NID PDF সংগ্রহ করুন</h1>
-  <p>আপনার জাতীয় পরিচয়পত্রের কপি নিরাপদে পেতে নির্বাচন কমিশনের অফিসিয়াল সেবা ব্যবহার করুন।</p>
-</header>
-<main class="wrap">
-  <section class="card">
-    <h2>📄 অফিসিয়াল NID সেবা</h2>
-    <p>নিজের NID অ্যাকাউন্টে প্রবেশ করে পরিচয় যাচাই সম্পন্ন করার পর প্রযোজ্য সেবা থেকে নিজের পরিচয়পত্রের কপি সংগ্রহ করুন।</p>
-    <a class="btn" href="https://services.nidw.gov.bd/nid-pub/" target="_blank" rel="noopener noreferrer">অফিসিয়াল NID পোর্টালে যান ↗</a>
-  </section>
-  <section class="card">
-    <h2>✅ কীভাবে এগোবেন</h2>
-    <ol class="steps">
-      <li>অফিসিয়াল NID পোর্টাল খুলুন।</li>
-      <li>নিজের অ্যাকাউন্টে নিবন্ধন বা লগইন করুন।</li>
-      <li>পোর্টালে চাওয়া তথ্য দিয়ে নিজের পরিচয় যাচাই করুন।</li>
-      <li>আপনার জন্য উপলভ্য হলে নিজের NID কপি ডাউনলোড করুন।</li>
-    </ol>
-  </section>
-  <section class="note">
-    <strong>🔒 গোপনীয়তা ও নিরাপত্তা</strong><br>
-    এই ওয়েবপেজ কোনো NID নম্বর, ভোটার নম্বর, জন্মতারিখ, OTP, পাসওয়ার্ড বা ব্যক্তিগত নথি সংগ্রহ বা সংরক্ষণ করে না।
-  </section>
-  <section class="card">
-    <h2>⚠️ গুরুত্বপূর্ণ সতর্কতা</h2>
-    <div class="warn">অন্য কারও ভোটার নম্বর বা ব্যক্তিগত তথ্য ব্যবহার করে তার NID PDF সংগ্রহ করবেন না। শুধু নিজের পরিচয়পত্র বা বৈধ অনুমোদন থাকা তথ্যের ক্ষেত্রেই অফিসিয়াল পদ্ধতি অনুসরণ করুন।</div>
-  </section>
+<header><nav class="nav"><div class="brand"><span class="brandmark">✦</span><span id="siteTitle">All Digital Sheba</span></div><div class="navright"><span class="balance">৳ 0.00</span><button class="circle" aria-label="প্রোফাইল">M</button></div></nav></header>
+<main>
+<section class="welcome"><h1>স্বাগতম, Maruf</h1><p>আপনার প্রয়োজনীয় ডিজিটাল সহায়তা এক জায়গায়। সেবার নিয়ম ও মূল্য আগে জেনে নিন।</p></section>
+<div class="toolbar"><h2>সকল ডিজিটাল সেবা</h2><input class="search" id="search" placeholder="সেবা খুঁজুন…" oninput="filterCards()"></div>
+<section class="grid" id="services">
+<article class="card" data-name="অনলাইন আবেদন সহায়তা"><div class="service-icon">📝</div><h3>অনলাইন আবেদন পূরণে সহায়তা</h3><span class="status">ℹ️ নিয়ম জেনে নিন</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('অনলাইন আবেদন পূরণে সহায়তা')">বিস্তারিত</button></article>
+<article class="card" data-name="সার্ভার কপি ডকুমেন্ট"><div class="service-icon">📄</div><h3>নিজের বৈধ ডকুমেন্ট ডাউনলোডে সহায়তা</h3><span class="status">ℹ️ অফিসিয়াল পোর্টাল</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('নিজের বৈধ ডকুমেন্ট ডাউনলোডে সহায়তা')">বিস্তারিত</button></article>
+<article class="card" data-name="সাইন কপি PDF"><div class="service-icon">✍️</div><h3>সাইন কপি ও PDF ফরম্যাটিং</h3><span class="status">ℹ️ বৈধ নথির জন্য</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('সাইন কপি ও PDF ফরম্যাটিং')">বিস্তারিত</button></article>
+<article class="card" data-name="PDF স্ক্যান"><div class="service-icon">📑</div><h3>স্ক্যান, প্রিন্ট ও PDF তৈরি</h3><span class="status">ℹ️ সেবা চালু</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('স্ক্যান, প্রিন্ট ও PDF তৈরি')">বিস্তারিত</button></article>
+<article class="card" data-name="জন্ম নিবন্ধন আবেদন সহায়তা"><div class="service-icon">📋</div><h3>জন্ম নিবন্ধন আবেদন বুঝতে সহায়তা</h3><span class="status">ℹ️ অফিসিয়াল নিয়ম</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('জন্ম নিবন্ধন আবেদন বুঝতে সহায়তা')">বিস্তারিত</button></article>
+<article class="card" data-name="NID correction guidance"><div class="service-icon">🪪</div><h3>NID সংশোধনের নিয়ম বুঝতে সহায়তা</h3><span class="status">ℹ️ নিজে আবেদন করুন</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('NID সংশোধনের নিয়ম বুঝতে সহায়তা')">বিস্তারিত</button></article>
+<article class="card" data-name="TIN certificate"><div class="service-icon">📃</div><h3>e-TIN পোর্টাল ব্যবহারে সহায়তা</h3><span class="status">ℹ️ অফিসিয়াল পোর্টাল</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('e-TIN পোর্টাল ব্যবহারে সহায়তা')">বিস্তারিত</button></article>
+<article class="card" data-name="ফর্ম ও ডকুমেন্ট প্রিন্ট"><div class="service-icon">🖨️</div><h3>ফর্ম, ছবি ও ডকুমেন্ট প্রিন্ট</h3><span class="status">ℹ️ সেবা চালু</span><div class="price">যোগাযোগ করুন</div><button onclick="requestService('ফর্ম, ছবি ও ডকুমেন্ট প্রিন্ট')">বিস্তারিত</button></article>
+</section>
+<div class="note"><b>গোপনীয়তা ও নিরাপত্তা:</b> এই ওয়েবসাইটে NID নম্বর, জন্মতারিখ, পাসওয়ার্ড, OTP, বায়োমেট্রিক বা পরিচয়পত্রের ছবি দেবেন না। সরকারি নথি কেবল সংশ্লিষ্ট সরকারি পোর্টাল ও অনুমোদিত প্রক্রিয়ায় সংগ্রহ করুন। আমরা সরকারি প্রতিষ্ঠান নই।</div>
 </main>
-<footer>নিরাপদে থাকুন • ব্যক্তিগত তথ্য সুরক্ষিত রাখুন<br>এটি একটি তথ্যভিত্তিক সহায়ক পেজ; সরকারি ওয়েবসাইট নয়।</footer>
+<footer>© <span id="year"></span> All Digital Sheba — ডিজিটাল সহায়তা কেন্দ্র<br>সেবা ও মূল্য সম্পর্কে আগে যোগাযোগ করে নিশ্চিত হয়ে নিন।</footer>
+<button class="support" onclick="openContact()">☏ Live Support</button><button class="theme" onclick="document.body.classList.toggle('dark')" aria-label="থিম বদলান">☾</button>
+<div class="modal" id="modal"><div class="dialog"><h2 id="modalTitle">সেবা সম্পর্কে জানতে</h2><p>এই নমুনা পেজে অনলাইনে অর্ডার বা পেমেন্ট নেওয়া হয় না। যোগাযোগের তথ্য যোগ করতে ওয়েবসাইটের মালিকের সঙ্গে কথা বলুন।</p><label>আপনার পছন্দের সেবা</label><input id="serviceName" readonly><label>প্রশ্ন বা বার্তা (ঐচ্ছিক)</label><textarea id="message" rows="3" placeholder="সেবাটি সম্পর্কে কী জানতে চান?"></textarea><div class="actions"><button class="primary" onclick="alert('এটি ডেমো ফর্ম। লাইভ যোগাযোগের জন্য সাইটে যাচাইকৃত ব্যবসায়িক যোগাযোগের তথ্য যোগ করুন।')">বার্তা প্রস্তুত</button><button class="secondary" onclick="closeModal()">বন্ধ করুন</button></div></div></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function filterCards(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.name.toLowerCase().includes(q)?'flex':'none')}
+function requestService(name){document.getElementById('serviceName').value=name;document.getElementById('modalTitle').textContent='সেবা: '+name;document.getElementById('modal').classList.add('open')}
+function openContact(){requestService('সাধারণ যোগাযোগ')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+</script>
 </body>
 </html>
